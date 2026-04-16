@@ -1,0 +1,56 @@
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Archivos sensibles
+*.env
+.env.*
+token.txt
+secrets.py
+config.py
+bot_token.py
+
+# Archivos de datos del bot
+characters.json
+*.json.bak
+*.db
+*.sqlite
+
+# Archivos de logs
+*.log
+*.log.*
+
+# IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de sistema
+.directory
+*.orig
+*.rej
+
+# Archivos de matplotlib
+*.png
+*.jpg
+*.jpeg
+*.gif
+diagrama.png
+
+# Archivos temporales
+*.tmp
+*.temp
+*.cache
